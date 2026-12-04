@@ -11,19 +11,18 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./atelier/stats-dark.8cef927e.svg"/><img src="./atelier/stats.79285ef4.svg" width="49%" alt="GitHub stats"/></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./atelier/languages-dark.f8f370b1.svg"/><img src="./atelier/languages.76f09871.svg" width="49%" alt="Top languages"/></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./atelier/stats-dark.dac290a1.svg"/><img src="./atelier/stats.409571d7.svg" width="49%" alt="GitHub stats"/></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./atelier/languages-dark.6814bbc0.svg"/><img src="./atelier/languages.dd411314.svg" width="49%" alt="Top languages"/></picture>
 </p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./atelier/activity-dark.a9711981.svg"/><img src="./atelier/activity.9c1614b8.svg" width="100%" alt="Contribution activity"/></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./atelier/activity-dark.ee2eb22e.svg"/><img src="./atelier/activity.40acdac7.svg" width="100%" alt="Contribution activity"/></picture></p>
 
 <p align="center">
   <a href="https://github.com/reykadiva/PasarNusa"><picture><source media="(prefers-color-scheme: dark)" srcset="./atelier/repo-1-dark.c8fd0a88.svg"/><img src="./atelier/repo-1.2fee7a52.svg" width="49%" alt="PasarNusa"/></picture></a>
-  <a href="https://github.com/reykadiva/scan-chan"><picture><source media="(prefers-color-scheme: dark)" srcset="./atelier/repo-2-dark.f4acc138.svg"/><img src="./atelier/repo-2.b38d758a.svg" width="49%" alt="scan-chan"/></picture></a>
-  <a href="https://github.com/reykadiva/Archie-ToDo"><picture><source media="(prefers-color-scheme: dark)" srcset="./atelier/repo-3-dark.e8d984ba.svg"/><img src="./atelier/repo-3.beb9bc60.svg" width="49%" alt="Archie-ToDo"/></picture></a>
-  <a href="https://github.com/reykadiva/LinkedMe"><picture><source media="(prefers-color-scheme: dark)" srcset="./atelier/repo-4-dark.04071097.svg"/><img src="./atelier/repo-4.992011b9.svg" width="49%" alt="LinkedMe"/></picture></a>
+  <a href="https://github.com/reykadiva/Archie-ToDo"><picture><source media="(prefers-color-scheme: dark)" srcset="./atelier/repo-2-dark.e8d984ba.svg"/><img src="./atelier/repo-2.beb9bc60.svg" width="49%" alt="Archie-ToDo"/></picture></a>
+  <a href="https://github.com/reykadiva/LinkedMe"><picture><source media="(prefers-color-scheme: dark)" srcset="./atelier/repo-3-dark.04071097.svg"/><img src="./atelier/repo-3.992011b9.svg" width="49%" alt="LinkedMe"/></picture></a>
 </p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./atelier/footer-dark.1d7b8f91.svg"/><img src="./atelier/footer.3afc321f.svg" width="100%" alt="Footer"/></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./atelier/footer-dark.7620c1d5.svg"/><img src="./atelier/footer.c714e023.svg" width="100%" alt="Footer"/></picture></p>
 
 <!-- readme-atelier:end -->
