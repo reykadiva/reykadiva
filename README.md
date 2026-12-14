@@ -11,11 +11,11 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./atelier/stats-dark.3b50a03c.svg"/><img src="./atelier/stats.eacab4ea.svg" width="49%" alt="GitHub stats"/></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./atelier/languages-dark.d682e916.svg"/><img src="./atelier/languages.b41cf0ca.svg" width="49%" alt="Top languages"/></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./atelier/stats-dark.9e4b8182.svg"/><img src="./atelier/stats.61656f08.svg" width="49%" alt="GitHub stats"/></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./atelier/languages-dark.490898df.svg"/><img src="./atelier/languages.6c600a9f.svg" width="49%" alt="Top languages"/></picture>
 </p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./atelier/activity-dark.28eb171b.svg"/><img src="./atelier/activity.83402e82.svg" width="100%" alt="Contribution activity"/></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./atelier/activity-dark.1e3678a9.svg"/><img src="./atelier/activity.f31eee90.svg" width="100%" alt="Contribution activity"/></picture></p>
 
 <p align="center">
   <a href="https://github.com/reykadiva/PasarNusa"><picture><source media="(prefers-color-scheme: dark)" srcset="./atelier/repo-1-dark.c8fd0a88.svg"/><img src="./atelier/repo-1.2fee7a52.svg" width="49%" alt="PasarNusa"/></picture></a>
@@ -23,6 +23,6 @@
   <a href="https://github.com/reykadiva/LinkedMe"><picture><source media="(prefers-color-scheme: dark)" srcset="./atelier/repo-3-dark.04071097.svg"/><img src="./atelier/repo-3.992011b9.svg" width="49%" alt="LinkedMe"/></picture></a>
 </p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./atelier/footer-dark.ecbf4c1c.svg"/><img src="./atelier/footer.8cd23d06.svg" width="100%" alt="Footer"/></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./atelier/footer-dark.ce15234d.svg"/><img src="./atelier/footer.7eb3f27b.svg" width="100%" alt="Footer"/></picture></p>
 
 <!-- readme-atelier:end -->
