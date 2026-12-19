@@ -11,11 +11,11 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./atelier/stats-dark.c0533f1c.svg"/><img src="./atelier/stats.897899e6.svg" width="49%" alt="GitHub stats"/></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./atelier/stats-dark.01cbc680.svg"/><img src="./atelier/stats.0edc5022.svg" width="49%" alt="GitHub stats"/></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="./atelier/languages-dark.5095c926.svg"/><img src="./atelier/languages.1cd3c00e.svg" width="49%" alt="Top languages"/></picture>
 </p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./atelier/activity-dark.e2588906.svg"/><img src="./atelier/activity.4740f92f.svg" width="100%" alt="Contribution activity"/></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./atelier/activity-dark.91b3746d.svg"/><img src="./atelier/activity.56ad0f10.svg" width="100%" alt="Contribution activity"/></picture></p>
 
 <p align="center">
   <a href="https://github.com/reykadiva/PasarNusa"><picture><source media="(prefers-color-scheme: dark)" srcset="./atelier/repo-1-dark.c8fd0a88.svg"/><img src="./atelier/repo-1.2fee7a52.svg" width="49%" alt="PasarNusa"/></picture></a>
@@ -23,6 +23,6 @@
   <a href="https://github.com/reykadiva/LinkedMe"><picture><source media="(prefers-color-scheme: dark)" srcset="./atelier/repo-3-dark.04071097.svg"/><img src="./atelier/repo-3.992011b9.svg" width="49%" alt="LinkedMe"/></picture></a>
 </p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./atelier/footer-dark.65921de5.svg"/><img src="./atelier/footer.329dc933.svg" width="100%" alt="Footer"/></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./atelier/footer-dark.b8ee691b.svg"/><img src="./atelier/footer.70555db1.svg" width="100%" alt="Footer"/></picture></p>
 
 <!-- readme-atelier:end -->
